@@ -1,0 +1,9 @@
+# hasil training lokal
+mlruns/
+mlflow.db
+mlflow.db.bak
+
+# cache dan setting editor
+__pycache__/
+*.pyc
+.vscode/
